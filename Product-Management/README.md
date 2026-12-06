@@ -100,5 +100,5 @@ Key Outcomes
 Skills: Product Strategy, Business Strategy, Market Research, Competitive Analysis, Product Innovation, Subscription Business Models, Growth Strategy, User Engagement, Business Model Analysis, Risk Assessment and Strategic Roadmapping.
 Note: The project represents a strategic case-study proposal supported by market research. The 2031 figures are proposed targets and projections, not achieved business outcomes. The recommendations were not implemented or deployed by Xbox.
 
-[View Project Presentation](Sahil Thakur XBox.pdf)
+[View Project Presentation](./Sahil%20Thakur%20XBox.pdf)
 
